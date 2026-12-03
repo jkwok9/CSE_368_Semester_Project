@@ -30,7 +30,7 @@ def document_input(label: str, key: str) -> str:
 
 
 def show_review(review: ResumeReview) -> None:
-    st.header("Sample review")
+    st.header("Resume review")
     st.metric("Approximate match score", f"{review['match_score']}/100")
     st.text(review["score_explanation"])
     st.caption("A match score estimates alignment with a job description. It does not predict hiring outcomes.")
@@ -57,7 +57,7 @@ def show_review(review: ResumeReview) -> None:
 def main() -> None:
     st.set_page_config(page_title="Resume Reviewer", layout="wide")
     st.title("Resume Reviewer")
-    st.info("Prototype mode displays the same sample review for every pair of inputs.")
+    #st.info("Prototype mode displays the same sample review for every pair of inputs.")
 
     resume_column, job_column = st.columns(2)
     with resume_column:
