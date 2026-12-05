@@ -1,6 +1,6 @@
 import streamlit as st
 
-from services.llm_service import ResumeReview, analyze_resume
+from services.llm_service import ResumeReview, analyze_resume, improve_resume
 from utils.file_parser import extract_text
 
 
@@ -53,11 +53,59 @@ def show_review(review: ResumeReview) -> None:
         else:
             st.caption("No items identified.")
 
+def improvement_assistant(resume_text, job_description):
+
+    st.divider()
+    st.header("Resume Improvement Assistant")
+
+    selected_section = st.selectbox(
+        "Select the section you want to improve",
+        [
+            "Projects",
+            "Work Experience",
+            "Technical Skills"
+        ]
+    )
+
+    if st.button("Improve selected section"):
+        try:
+            with st.spinner("Improving resume section..."):
+                result = improve_resume(
+                    resume_text,
+                    job_description,
+                    selected_section
+                )
+
+        except ConnectionError:
+            st.error("Could not get a response from the local model.")
+            return
+
+        except ValueError:
+            st.error("Could not generate a valid improvement. Please try again.")
+            return
+
+        st.subheader("Original section")
+        st.write(result["original_section"])
+
+        st.subheader("Improved section")
+        st.write(result["improved_section"])
+
+        st.subheader("Recommendations")
+        for item in result["recommendations"]:
+            st.write(item)
+
+        st.subheader("Suggested keywords")
+        for item in result["suggested_keywords"]:
+            st.write(item)
+
+        st.subheader("Explanation")
+        st.write(result["explanation"])
+
+
 
 def main() -> None:
     st.set_page_config(page_title="Resume Reviewer", layout="wide")
     st.title("Resume Reviewer")
-    #st.info("Prototype mode displays the same sample review for every pair of inputs.")
 
     resume_column, job_column = st.columns(2)
     with resume_column:
@@ -88,7 +136,8 @@ def main() -> None:
 
     if "review" in st.session_state:
         show_review(st.session_state["review"])
-
+        improvement_assistant(resume_text, job_description)
 
 if __name__ == "__main__":
     main()
+
