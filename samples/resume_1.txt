@@ -1,0 +1,16 @@
+Name: Jordan Lee
+Education: B.S. Computer Science, State University, 2026 (GPA 3.6)
+
+Skills: Python, SQL, Git, JavaScript, HTML/CSS, Flask
+
+Experience:
+Software Engineering Intern, Brightline Tech (Summer 2025)
+- Built REST API endpoints in Python/Flask for an internal inventory tool
+- Wrote SQL queries to generate weekly sales reports
+- Used Git and pull requests for code review with a team of 5
+
+Projects:
+Course Planner Web App
+- Built a web app in Flask and PostgreSQL that lets students plan class schedules
+Task Tracker
+- Created a JavaScript to-do app with local storage

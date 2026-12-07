@@ -1,0 +1,15 @@
+Name: Riley Chen
+Education: High School Diploma, 2024
+Online coursework: Google Data Analytics Certificate (2025)
+
+Skills: SQL, Python (pandas), Excel, Tableau, data cleaning
+
+Experience:
+Data Assistant, Metro Retail Co. (2025–present, 1 year)
+- Cleaned and organized sales data using Python and Excel
+- Built Tableau dashboards showing monthly store performance
+- Wrote SQL queries to pull customer purchase data
+
+Projects:
+Housing Prices Analysis
+- Analyzed a public housing dataset with pandas and visualized trends in Tableau

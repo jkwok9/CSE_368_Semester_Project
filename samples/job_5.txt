@@ -1,0 +1,11 @@
+Machine Learning Engineer – Nova AI Labs
+
+Required:
+- Bachelor's degree in Computer Science or related field
+- Experience training machine learning models with PyTorch or TensorFlow
+- Experience deploying ML models to production
+- Strong Python skills
+
+Preferred:
+- Experience with computer vision
+- Familiarity with cloud platforms (AWS or GCP)

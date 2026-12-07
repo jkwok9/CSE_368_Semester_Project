@@ -1,0 +1,12 @@
+Backend Engineer – CloudPeak Systems
+
+Required:
+- Bachelor's degree in Computer Science or Engineering
+- 3+ years of professional experience in backend development
+- Strong proficiency in Java
+- Experience with AWS (EC2, S3, Lambda)
+- Experience designing and maintaining REST APIs
+
+Preferred:
+- Experience with Docker and Kubernetes
+- Knowledge of distributed systems
