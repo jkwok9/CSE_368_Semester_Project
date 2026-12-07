@@ -1,0 +1,14 @@
+Name: Taylor Brooks
+Education: B.S. Computer Science, Ridgeview University, 2026
+
+Skills: Python, NumPy, Java, Git
+
+Experience:
+Teaching Assistant, Intro to Programming, Ridgeview University (2025–2026)
+- Held weekly office hours and graded Python assignments
+
+Projects:
+Grade Predictor
+- Wrote a Python script using NumPy to calculate the average of student grades and estimate final scores
+Class Project – Image Sorter
+- Worked with a team to sort images into folders by file name

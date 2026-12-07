@@ -1,0 +1,11 @@
+Junior Software Developer – Northfield Solutions
+
+Required:
+- Bachelor's degree in Computer Science or related field
+- Experience with Python
+- Working knowledge of SQL and relational databases
+- Familiarity with Git and version control
+
+Preferred:
+- Experience building REST APIs
+- Exposure to JavaScript or frontend development

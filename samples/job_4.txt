@@ -1,0 +1,11 @@
+Frontend Developer – Pixelway Studio
+
+Required:
+- Bachelor's degree in Computer Science, IT, or related field
+- Proficiency in JavaScript, HTML, and CSS
+- Experience building user interfaces with React
+- Experience with responsive web design
+
+Preferred:
+- Familiarity with TypeScript
+- Experience working with REST APIs
