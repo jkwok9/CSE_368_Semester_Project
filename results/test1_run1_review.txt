@@ -1,0 +1,37 @@
+Resume review
+
+Approximate match score
+
+68/100
+The resume meets most required qualifications, including Python, SQL, and Git, but lacks a bachelor's degree in Computer Science or related field, minimum work experience, and exposure to JavaScript or frontend development. The relevant experience and projects section is strong, but could be more detailed. The overall score is 68 due to the missing qualifications, but the resume is still competitive in terms of technical skills.
+
+A match score estimates alignment with a job description. It does not predict hiring outcomes.
+
+Overall assessment
+
+The resume meets most of the required qualifications but lacks some important qualifications.
+
+Matching skills
+• Python
+• SQL
+• Git
+• Flask
+Missing or unclear qualifications
+• Bachelor's degree in Computer Science or related field
+• Minimum work experience
+• Exposure to JavaScript or frontend development
+• Working knowledge of relational databases
+Relevant experience and projects
+• Software Engineering Intern, Brightline Tech (Summer 2025)
+• Course Planner Web App
+• Task Tracker
+Improvement recommendations
+• Consider adding more details about the projects, such as the technology stack used and the problems solved.
+• Include a personal statement or summary to highlight key skills and experiences.
+• Quantify achievements and impact wherever possible.
+• Consider adding relevant soft skills or certifications.
+Suggested keywords
+• relational databases
+• API design
+• project management
+• team collaboration

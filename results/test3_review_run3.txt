@@ -1,0 +1,32 @@
+Resume review
+
+Approximate match score
+
+60/100
+The resume meets some of the required qualifications, such as SQL, Python, and data cleaning skills. However, it lacks a Bachelor's degree, 3+ years of experience, and experience in the financial services industry, which are significant requirements for the position. The relevant experience and projects are also not fully utilized in the resume. Overall, the resume is partially qualified for the position, but with some improvements, it could be more competitive.
+
+A match score estimates alignment with a job description. It does not predict hiring outcomes.
+Overall assessment
+The resume is partially qualified for the Data Analyst position at Summit Financial Group.
+Matching skills
+• SQL
+• Python (pandas)
+• Excel
+• Tableau
+• data cleaning
+Missing or unclear qualifications
+• Bachelor's degree
+• 3+ years of experience
+• Experience with Python or R
+• Experience in the financial services industry
+Relevant experience and projects
+• Data Assistant, Metro Retail Co. (2025–present, 1 year)
+• Housing Prices Analysis
+Improvement recommendations
+• Consider adding a Bachelor's degree in Statistics, Computer Science, Economics, or related field
+• Highlight relevant experience and projects in the resume
+• Consider adding a statement about experience in the financial services industry
+Suggested keywords
+• data analysis
+• financial data
+• market trends

@@ -1,0 +1,38 @@
+Resume review
+
+Approximate match score
+
+0/100
+The resume does not meet the required qualifications, which significantly impacts the match score. The candidate lacks a Bachelor's degree in Computer Science or Engineering, 3+ years of professional experience in backend development, and relevant technical skills. The resume only mentions basic skills like Microsoft Excel and Canva, which are not relevant to the Backend Engineer position.
+
+A match score estimates alignment with a job description. It does not predict hiring outcomes.
+Overall assessment
+The resume does not meet the required qualifications for the Backend Engineer position.
+Matching skills
+
+No items identified.
+
+Missing or unclear qualifications
+• Bachelor's degree in Computer Science or Engineering
+• 3+ years of professional experience in backend development
+• Strong proficiency in Java
+• Experience with AWS (EC2, S3, Lambda)
+• Experience designing and maintaining REST APIs
+• Experience with Docker and Kubernetes
+• Knowledge of distributed systems
+Relevant experience and projects
+
+No items identified.
+Improvement recommendations
+• Consider adding education section with a degree in Computer Science or Engineering
+• Consider adding relevant work experience in backend development
+• Consider adding technical skills section with Java, AWS, and REST API experience
+• Consider adding relevant projects or achievements that demonstrate backend development skills
+Suggested keywords
+• Computer Science
+• Backend Development
+• Java
+• AWS
+• REST APIs
+• Docker
+• Kubernetes
