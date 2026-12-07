@@ -1,0 +1,27 @@
+Original section
+
+Projects
+
+Website Project
+
+- Worked on a website for a class Group Project
+- Contributed to a team software project
+
+Improved section
+
+Project Experience
+
+- Developed a website for a class utilizing web development principles, honing my skills in user interface design and functionality.
+- Collaborated with a team on a software project, applying problem-solving skills and teamwork to deliver a successful outcome.
+
+Recommendations
+-
+
+Suggested keywords
+-Web development
+-Software development
+-Team collaboration
+
+Explanation
+
+The original section was improved by rephrasing the project descriptions to focus on the skills and experience gained, highlighting the relevance to web development and teamwork required for the frontend developer role.

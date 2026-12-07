@@ -1,0 +1,30 @@
+Original section
+
+Projects
+
+Course Planner Web App
+
+    Built a web app in Flask and PostgreSQL that lets students plan class schedules Task Tracker
+    Created a JavaScript to-do app with local storage
+
+Improved section
+
+Course Planner Web App and Task Tracker Projects
+
+    Built a web app in Flask and PostgreSQL that lets students plan class schedules
+    Implemented a JavaScript to-do app with local storage, utilizing local storage to persist data and enhancing user experience
+
+Recommendations
+-Suggested keywords
+
+-Backend Development
+
+-Frontend Development
+
+-Local Storage
+
+-Relational Databases
+
+Explanation
+
+The improved section highlights the candidate's experience with Flask and PostgreSQL for the Course Planner Web App, and adds details about the JavaScript to-do app, emphasizing local storage to enhance user experience.

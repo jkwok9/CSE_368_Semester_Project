@@ -1,0 +1,33 @@
+Resume review
+
+Approximate match score
+
+70/100
+The resume meets most required qualifications, but lacks PyTorch or TensorFlow experience, deployment experience, computer vision experience, and cloud platform experience. The relevant experience and projects are a good start, but could be improved with more details and technical skills. The suggested keywords can help improve the resume's visibility in applicant tracking systems and attract the attention of hiring managers.
+
+A match score estimates alignment with a job description. It does not predict hiring outcomes.
+Overall assessment
+The resume is strong in terms of matching required qualifications, but lacks some important qualifications, such as technical skills and work experience.
+Matching skills
+• Python
+• NumPy
+• Git
+Missing or unclear qualifications
+• PyTorch or TensorFlow experience
+• Deployment experience
+• Computer vision experience
+• Cloud platform experience (AWS or GCP)
+Relevant experience and projects
+• Teaching Assistant, Intro to Programming, Ridgeview University (2025–2026)
+• Grade Predictor
+• Class Project – Image Sorter
+Improvement recommendations
+• Consider adding more technical skills, such as experience with machine learning frameworks and data structures.
+• Include more details about the Teaching Assistant role, such as specific skills used or achievements.
+• Consider adding more context to the projects, such as the technologies used and the challenges faced.
+Suggested keywords
+• machine learning
+• PyTorch
+• TensorFlow
+• cloud platforms
+• computer vision

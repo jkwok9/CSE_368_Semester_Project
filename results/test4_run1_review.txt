@@ -1,0 +1,39 @@
+Resume review
+
+Approximate match score
+
+46/100
+The resume lacks key qualifications, such as a degree in Computer Science or related field, and technical skills like proficiency in JavaScript, HTML, and CSS. The relevant experience is somewhat relevant, but the description is brief. The resume could benefit from more specific details about the technical skills used in the IT Help Desk role and any experience with React or responsive web design.
+
+A match score estimates alignment with a job description. It does not predict hiring outcomes.
+Overall assessment
+The resume is somewhat lacking in key qualifications, but demonstrates some potential for a frontend developer position.
+Matching skills
+• Programming
+• Problem solving
+• Computers
+Missing or unclear qualifications
+• Bachelor's degree in Computer Science, IT, or related field
+• Proficiency in JavaScript, HTML, and CSS
+• Experience building user interfaces with React
+• Experience with responsive web design
+• Familiarity with TypeScript
+• Experience working with REST APIs
+Relevant experience and projects
+• IT Help Desk Student Worker
+• Website Project
+• Group Project
+Improvement recommendations
+• Consider adding a more specific description of the technical skills used in the IT Help Desk role.
+• Consider highlighting any experience with React or responsive web design.
+• Consider adding a link to the website project or a brief description of the project.
+• Consider adding any relevant coursework or training.
+• Consider adding a section for relevant projects or personal projects.
+• Consider adding a section for relevant certifications or training.
+Suggested keywords
+• JavaScript
+• HTML
+• CSS
+• React
+• Responsive web design
+• REST APIs

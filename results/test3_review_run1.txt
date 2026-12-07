@@ -1,0 +1,33 @@
+Resume review
+
+Approximate match score
+
+0/100
+The resume lacks a Bachelor's degree in a relevant field, which significantly impacts the score. Additionally, the resume lacks 3+ years of experience in a data analyst role, which is a crucial requirement. Although the resume mentions relevant skills, they are not sufficient to compensate for the missing education and experience.
+
+A match score estimates alignment with a job description. It does not predict hiring outcomes.
+Overall assessment
+The resume has some strengths, but significant gaps in education and experience, which are crucial for the Data Analyst role.
+Matching skills
+• SQL
+• Python (pandas)
+• Excel
+• Tableau
+• data cleaning
+Missing or unclear qualifications
+• Bachelor's degree in Statistics, Computer Science, Economics, or related field
+• 3+ years of experience in a data analyst role
+• Experience with Python or R for data analysis
+• Experience in the financial services industry
+Relevant experience and projects
+• Data Assistant, Metro Retail Co. (2025–present, 1 year)
+Improvement recommendations
+• Riley Chen should consider acquiring a Bachelor's degree in a relevant field, preferably in Statistics, Computer Science, Economics, or a related field.
+• Riley Chen should aim to gain at least 3+ years of experience in a data analyst role, possibly through additional education or relevant work experience.
+• Riley Chen should explore opportunities to develop experience with Python or R for data analysis.
+• Riley Chen should consider gaining experience in the financial services industry to increase competitiveness for the Data Analyst role.
+Suggested keywords
+• Data Analysis
+• Financial Services
+• Statistics
+• Computer Science

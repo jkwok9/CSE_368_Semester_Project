@@ -1,0 +1,35 @@
+Resume review
+
+Approximate match score
+
+42/100
+The resume lacks essential education and work experience requirements, which significantly impacts the score. While the candidate has some matching skills, the resume falls short in meeting the required qualifications for the role.
+
+A match score estimates alignment with a job description. It does not predict hiring outcomes.
+Overall assessment
+The resume has a good foundation, but lacks essential education and work experience requirements.
+Matching skills
+• SQL
+• Python (pandas)
+• Excel
+• Tableau
+• data cleaning
+Missing or unclear qualifications
+• Bachelor's degree in Statistics, Computer Science, Economics, or related field
+• 3+ years of experience in a data analyst role
+• Experience with Python or R for data analysis
+Relevant experience and projects
+• Data Assistant, Metro Retail Co. (2025–present, 1 year)
+• Housing Prices Analysis
+Improvement recommendations
+• Consider adding a Bachelor's degree in Statistics, Computer Science, Economics, or related field.
+• Consider adding more work experience, ideally in the financial services industry.
+• Consider adding a certification in data analysis or a related field.
+• Enhance the project description to showcase the skills and tools used.
+• Highlight relevant projects and achievements to demonstrate the candidate's capabilities.
+Suggested keywords
+• data analysis
+• statistical modeling
+• machine learning
+• data visualization
+• financial analysis
