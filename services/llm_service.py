@@ -123,43 +123,6 @@ def validate_response(result):
     return result
 
 def improve_resume(resume_text, job_description, selected_section):
-# !!This promt has issues with showing sections seperately in the Resume Improvement Assistant. 
-#     prompt = f"""
-# You are a resume improvement assistant.
-
-# Improve the selected section of the resume based on the job description.
-
-# Resume:
-# {resume_text}
-
-# Job description:
-# {job_description}
-
-# Selected Section:
-# {selected_section}
-
-# Perform the following tasks and return the results as a JSON object:
-
-# - original_section (string): Include only the original text of the selected section.
-# - improved_section (string): Rewrite the selected section to better match the job requirements.
-# - recommendations (list of strings): Suggest more improvements to the selected section.
-# - suggested_keywords (list of strings): Suggest relevant keywords based on the job description.
-# - explanation (string): Explain the changes made to the selected section.
-
-# Use clear and professional language.
-# Improve only the selected section.
-# Preserve the original facts and meaning.
-# Do not invent skills, qualifications, or experience.
-# Do not add information that is not in the original section.
-# Suggest additional information separately and only if applicable.
-
-# If the selected section does not exist, return empty strings
-# for original_section and improved_section and provide recommendations.
-
-# Use empty lists when there are no items.
-# Return only valid JSON.
-# """
-
     prompt = f"""
 You are a resume improvement assistant.
 

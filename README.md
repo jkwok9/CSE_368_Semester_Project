@@ -15,8 +15,3 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
-
-
-## Ollama integration
-
-`services/llm_service.py` exposes `analyze_resume(resume_text, job_description)` and defines the response fields in `ResumeReview`. Replace the sample implementation with the local model call. Validate its JSON response before returning it, including the required fields and an integer `match_score` between 0 and 100. Use `score_explanation` to describe how the score was generated. Raise `ConnectionError` for an unavailable model or runtime and `ValueError` for an invalid response. When the real service is connected, remove the prototype banner and rename the review heading in `app.py`.
